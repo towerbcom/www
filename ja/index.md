@@ -4,8 +4,9 @@
 
 ![../towerb.png]
 
-<a class="twitter-timeline" data-lang="ja" data-width="640" data-height="480" href="https://twitter.com/towerb_info?ref_src=twsrc%5Etfw">Tweets by towerb_info</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-<a href="https://twitter.com/towerb_info?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-size="large" data-lang="ja" data-show-count="false">Follow @towerb_info</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">Googleカレンダーの予定をホーム画面からすぐに確認できるAndroid用ウィジェットをリリースしました！
+https://t.co/NvB225Z4uT https://t.co/RbhXNJvlid</p>&mdash; Yasui@towerb (@towerb_info) <a href="https://x.com/towerb_info/status/2136450966283231543?ref_src=twsrc%5Etfw">December 25, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 # GAMES
 
