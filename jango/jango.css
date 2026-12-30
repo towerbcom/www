@@ -1,14 +1,8 @@
-h1 {
-    background-color: #f50;
-}
-h2 {
-    border-color: #f50;
+:root {
+    --accent: #ff961e;
 }
 img[id^='jango-screenshot-'] {
     max-width: 30%;
-}
-#jango-feature {
-    width: 512px;
 }
 #jango-icon {
     width: 114px;

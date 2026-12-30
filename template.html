@@ -2,13 +2,40 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="$lang$" xml:lang="$lang$">
 <head>
   <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <title>$title$</title>
+  <meta name="description" content="$description$"/>
   <link rel="stylesheet" href="$base_css$"/>
   <link rel="stylesheet" href="$css$"/>
   <link rel="icon" type="image/png" href="$favicon$"/>
   $head$
 </head>
-<body>
+<body class="$body_class$">
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-logo" href="/ja/index.html"><img src="/towerb.png" alt="towerb"/></a>
+    <nav class="site-nav">
+      <a href="/ja/index.html">トップ</a>
+      <a href="/jango/ja/index.html">JANGO</a>
+      <a href="/mosaiq/ja/index.html">MOSAIQ</a>
+      <a href="/honoca/ja/index.html">Honoca</a>
+      <a href="https://x.com/towerb_info">X</a>
+      <a href="https://www.instagram.com/towerb_info/">Instagram</a>
+    </nav>
+  </div>
+</header>
+<main class="site-main">
 $body$
+</main>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <span>&copy; towerb</span>
+    <nav class="site-footer-nav">
+      <a href="https://x.com/towerb_info">X</a>
+      <a href="https://www.instagram.com/towerb_info/">Instagram</a>
+      <a href="mailto:info@towerb.com">お問い合わせ</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>

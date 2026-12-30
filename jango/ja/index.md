@@ -1,12 +1,35 @@
 %lang ja
 %title JANGO - 対戦並び替えパズル
+%description JANGOは誰でも簡単に楽しめる対戦型のパズルゲーム。操作は5つのピースを並び替えるだけ。連鎖の爽快感と白熱の対戦が楽しめます。Android/iOSで完全無料配信中。
 %base_css ../../towerb.css
 %css ../jango.css
+%body_class detail-page
 %favicon ../jango-favicon.png
 
-# JANGO - 対戦並び替えパズル
+<p class="breadcrumb"><a href="../../ja/index.html">作品一覧</a> &rsaquo; JANGO</p>
 
-[../jango-feature.png](![../jango-feature.png])
+<div class="work-hero">
+<div>
+<span class="work-tag">GAME</span>
+<p class="work-title">JANGO</p>
+<p class="work-catch">対戦並び替えパズル</p>
+<div class="info-box">
+<table>
+<tr><th>タイトル</th><td>JANGO(ジャンゴ)</td></tr>
+<tr><th>ジャンル</th><td>対戦パズルゲーム</td></tr>
+<tr><th>料金</th><td>完全無料(広告あり)</td></tr>
+<tr><th>対応OS</th><td>Android / iOS</td></tr>
+</table>
+<div class="store-badges">
+<a href="https://play.google.com/store/apps/details?id=com.towerb.JANGO"><img src="../../ja/google-play-badge.png" alt="Google Playで手に入れよう"/></a>
+<a href="https://apps.apple.com/jp/app/jango/id1588569732"><img src="../../ja/app-store-badge-jp.png" alt="App Storeからダウンロード"/></a>
+</div>
+</div>
+</div>
+<div class="work-feature">
+<a href="../jango-feature.png"><img src="../jango-feature.png" alt="JANGO"/></a>
+</div>
+</div>
 
 JANGOは誰でも簡単に楽しめる対戦型のパズルゲームです。
 操作は出現する5つのピースを並び替えるだけ。
@@ -45,16 +68,6 @@ JANGOは誰でも簡単に楽しめる対戦型のパズルゲームです。
 コインを使うことでスコアを強化することはできますが、勝敗に影響がある要素は強化できません。
 勝ち負けはプレイヤーの力と少しの運で決まります。
 
-## 概要
-
-タイトル: JANGO(ジャンゴ)
-ジャンル: 対戦パズルゲーム
-料金: 完全無料(広告あり)
-配信プラットフォーム: Android/iOS
-
-[https://play.google.com/store/apps/details?id=com.towerb.JANGO](![../../ja/google-play-badge.png]) \
-[https://apps.apple.com/jp/app/jango/id1588569732](![../../ja/app-store-badge-jp.png])
-
 ## プロモーション動画(Youtube)
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/VxVtVf3Dcl0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -63,3 +76,4 @@ JANGOは誰でも簡単に楽しめる対戦型のパズルゲームです。
 
 * [specification.html](仕様詳細)
 * [privacypolicy.html](プライバシーポリシー)
+* [../../ja/index.html](作品一覧へ戻る)

@@ -1,9 +1,13 @@
-h1 {
-    background-color: #00f;
+:root {
+    --accent: #465adc;
 }
-h2 {
-    border-color: #00f;
-}
-img {
+#mosaiq-game-ja, #mosaiq-instruction-1-ja, #mosaiq-instruction-2-ja,
+#mosaiq-title-ja, #mosaiq-ranking-ja, #mosaiq-level-ja {
     max-width: 30%;
+    border-radius: 12px;
+}
+#mosaiq-icon-128x128 {
+    width: 96px;
+    height: 96px;
+    border-radius: 20px;
 }

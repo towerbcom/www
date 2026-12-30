@@ -1,12 +1,35 @@
 %lang ja
 %title MOSAIQ - 回転色合わせパズル
+%description MOSAIQはスマートフォン用に作られた回転色合わせパズル。タップしてピースを回転させ、向かい合う三角形の色を合わせるだけ。Android/iOSで基本無料配信中。
 %base_css ../../towerb.css
 %css ../mosaiq.css
+%body_class detail-page
 %favicon ../mosaiq-favicon.png
 
-# MOSAIQ - 回転色合わせパズル
+<p class="breadcrumb"><a href="../../ja/index.html">作品一覧</a> &rsaquo; MOSAIQ</p>
 
-[../mosaiq-feature.png](![../mosaiq-feature.png])
+<div class="work-hero">
+<div>
+<span class="work-tag">GAME</span>
+<p class="work-title">MOSAIQ</p>
+<p class="work-catch">回転色合わせパズル</p>
+<div class="info-box">
+<table>
+<tr><th>タイトル</th><td>MOSAIQ(モザイク)</td></tr>
+<tr><th>ジャンル</th><td>パズルゲーム</td></tr>
+<tr><th>料金</th><td>基本無料(広告及びアプリ内課金あり)</td></tr>
+<tr><th>対応OS</th><td>Android / iOS</td></tr>
+</table>
+<div class="store-badges">
+<a href="https://play.google.com/store/apps/details?id=com.towerb.roco"><img src="../../ja/google-play-badge.png" alt="Google Playで手に入れよう"/></a>
+<a href="https://apps.apple.com/jp/app/mosaiq/id1532791677"><img src="../../ja/app-store-badge-jp.png" alt="App Storeからダウンロード"/></a>
+</div>
+</div>
+</div>
+<div class="work-feature">
+<a href="../mosaiq-feature.png"><img src="../mosaiq-feature.png" alt="MOSAIQ"/></a>
+</div>
+</div>
 
 MOSAIQは新しくてユニークな、スマートフォン用に作られたパズルゲームです。
 ルールは簡単です。タップしてピースを回転させ、向かい合う三角形の色を合わせるだけ。これでピースを消すことができます。
@@ -14,17 +37,7 @@ MOSAIQは新しくてユニークな、スマートフォン用に作られた�
 一度に多くのピースをつなげたり、連鎖で消すことで高得点を取ることができます。
 ぜひこの新しいゲームを遊んでみて下さい。
 
-## 概要
-
-タイトル: MOSAIQ(モザイク)
-ジャンル: パズルゲーム
-料金: 基本無料(広告及びアプリ内課金あり)
-配信プラットフォーム: Android/iOS
-
 ![../mosaiq-icon-128x128.png]
-
-[https://play.google.com/store/apps/details?id=com.towerb.roco](![../../ja/google-play-badge.png]) \
-[https://apps.apple.com/jp/app/mosaiq/id1532791677](![../../ja/app-store-badge-jp.png])
 
 ## ゲーム説明
 
@@ -53,3 +66,4 @@ MOSAIQは新しくてユニークな、スマートフォン用に作られた�
 
 * [specification.html](仕様詳細)
 * [privacypolicy.html](プライバシーポリシー)
+* [../../ja/index.html](作品一覧へ戻る)

@@ -2,6 +2,7 @@
 %title MOSAIQ プライバシーポリシー
 %base_css ../../towerb.css
 %css ../mosaiq.css
+%body_class detail-page
 %favicon ../mosaiq-favicon.png
 
 # MOSAIQ プライバシーポリシー

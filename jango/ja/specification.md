@@ -2,6 +2,7 @@
 %title JANGO - 仕様詳細
 %base_css ../../towerb.css
 %css ../jango.css
+%body_class detail-page
 %favicon ../jango-favicon.png
 
 # 仕様詳細

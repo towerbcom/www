@@ -2,6 +2,7 @@
 %title MOSAIQ 仕様詳細
 %base_css ../../towerb.css
 %css ../mosaiq.css
+%body_class detail-page
 %favicon ../mosaiq-favicon.png
 
 # 詳細仕様

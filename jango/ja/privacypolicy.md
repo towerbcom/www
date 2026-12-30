@@ -2,6 +2,7 @@
 %title JANGO プライバシーポリシー
 %base_css ../../towerb.css
 %css ../jango.css
+%body_class detail-page
 %favicon ../jango-favicon.png
 
 # JANGO プライバシーポリシー

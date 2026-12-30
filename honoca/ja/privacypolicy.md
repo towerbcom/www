@@ -2,6 +2,7 @@
 %title Honoca プライバシーポリシー
 %base_css ../../towerb.css
 %css ../honoca.css
+%body_class detail-page
 %favicon ../honoca-favicon.png
 
 # Honoca プライバシーポリシー
